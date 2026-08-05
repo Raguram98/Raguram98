@@ -1,67 +1,37 @@
 # Hi 👋, I'm Raguram
 
-🎯 Aspiring ASP.NET Core Developer  
-💻 .NET | C# | EF Core | SQL Server  
-
-
+### 🎯 Full Stack Developer | ASP.NET Core & Angular
+ 
 ## 👨‍💻 About Me
-
-- 💡 Passionate about Backend Development with ASP.NET Core
-- 🔨 Currently building real-world .NET Web API projects
-
+- 🚀 Full Stack Developer building secure, scalable apps with ASP.NET Core & Angular
+- 🤖 Using AI tools (Copilot, ChatGPT, Claude, Gemini) to code faster and cleaner
 ---
 
 ## 🛠️ Tech Stack
+ 
+**Frontend:** Angular · TypeScript · Tailwind CSS · RxJS · Bootstrap
 
-### 💻 Backend
-- C#
-- ASP.NET Core
-- Entity Framework Core
-- LINQ
-- REST APIs
+**Backend:** C# · ASP.NET Core Web API · EF Core · REST APIs · JWT Auth
 
-### 🗄️ Database
-- SQL Server
-- Basic Database Design
-- CRUD Operations
+**Database:** SQL Server · PostgreSQL · MySQL
 
-### 🎨 Frontend 
-- HTML
-- CSS
-- JavaScript 
+**AI Tools:** GitHub Copilot · ChatGPT · Claude · Gemini
 
-### ⚙️ Tools
-- Visual Studio 2022
-- VS Code
-- Git & GitHub
-- Postman
-- SQL Server Management Studio (SSMS)
-
+**Tools:** Git · Visual Studio · VS Code · Postman
+ 
 ---
 
 ## 📌 Featured Projects
 
-### 🖥️ PC Store API (ASP.NET Core Minimal API)
-- Built using ASP.NET Core
-- Entity Framework Core with SQL Server
-- DTOs & Clean Architecture
-- CRUD operations for Users & PC Builds
-- FluentValidation integration
-
-🔗 GitHub Repo: https://github.com/Raguram98/pc-store_minimal-api
-
-
-
-### 📊 System Resource Monitoring App (C# Console App)
-- Cross-platform (Windows & Linux)
-- CPU, RAM & Disk usage tracking
-- Beginner-friendly architecture
-- Plugin support
-
-🔗 GitHub Repo: https://github.com/Raguram98/system-resource-monitoring-app
+### 🖥️ [TaskFlow – Task Manager App](https://github.com/Raguram98)
+Helps users organize and track their daily tasks with secure login and real-time updates.
+ 
+### 🖥️ [PC Store API](https://github.com/Raguram98/pc-store_minimal-api)
+Backend for managing a PC store's users and computer parts - handling secure access and product data.
+ 
+### 📊 [System Resource Monitor](https://github.com/Raguram98/system-resource-monitoring-app)
+Lets users check their system's CPU, RAM & disk usage right from the terminal.
 
 ---
 
-⭐ Thank you for visiting my profile!
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=raguram97&label=Profile%20views&color=0e75b6&style=flat" alt="raguram97" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=raguram98&label=Profile%20views&color=0e75b6&style=flat" alt="raguram98" /> </p>
